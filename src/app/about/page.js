@@ -56,66 +56,7 @@ export default function AboutPage() {
           </div>
 
           {/* Contact Section */}
-          <div className="pt-8 border-t border-gray-200">
-            <h2 className="text-xl font-bold text-gray-500 mb-6 font-headline">Contact</h2>
-            <form
-              action="https://formsubmit.co/cassie@pixel-farmers.com"
-              method="POST"
-              className="space-y-5 max-w-md"
-            >
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_next" value="https://lawnwalker.vercel.app/thank-you" />
-
-              <div>
-                <label className="block text-sm text-gray-600 mb-2 font-light">Name</label>
-                <input
-                  type="text"
-                  name="name"
-                  required
-                  className="w-full bg-white text-gray-900 border border-gray-300 px-4 py-2.5 rounded focus:outline-none focus:border-gray-500 transition-colors font-light"
-                />
-              </div>
-
-              <div>
-                <label className="block text-sm text-gray-600 mb-2 font-light">Email</label>
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  className="w-full bg-white text-gray-900 border border-gray-300 px-4 py-2.5 rounded focus:outline-none focus:border-gray-500 transition-colors font-light"
-                />
-              </div>
-
-              <div>
-                <label className="block text-sm text-gray-600 mb-2 font-light">Message</label>
-                <textarea
-                  name="message"
-                  rows="5"
-                  required
-                  className="w-full bg-white text-gray-900 border border-gray-300 px-4 py-2.5 rounded focus:outline-none focus:border-gray-500 transition-colors font-light resize-none"
-                ></textarea>
-              </div>
-
-              <button
-                type="submit"
-                className="bg-gray-900 hover:bg-gray-800 text-white px-6 py-2.5 rounded transition-colors font-light text-sm tracking-wide"
-              >
-                Send Message
-              </button>
-            </form>
-          </div>
-
-          {/* Shop Link */}
-          <div className="pt-4">
-            <Link 
-              href="https://lawnwalker.etsy.com" 
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-gray-600 hover:text-gray-900 transition-colors font-light underline"
-            >
-              View Shop →
-            </Link>
-          </div>
+          
         </div>
       </motion.div>
     </main>
