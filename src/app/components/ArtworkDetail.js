@@ -145,9 +145,37 @@ export default function ArtworkDetail({ product }) {
               </p>
             )}
 
-            <div>
+            <div className="space-y-3">
               {available ? <AddToCartButton product={product} /> : <SoldIndicator />}
+              {available && (
+                <p className="flex items-center gap-1.5 text-xs font-light text-gray-400">
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    className="w-3.5 h-3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.3"
+                  >
+                    <rect x="3" y="7" width="10" height="7" rx="1.5" />
+                    <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" />
+                  </svg>
+                  Secure checkout by Stripe
+                </p>
+              )}
             </div>
+
+            {available && (
+              <div className="border-t border-gray-100 pt-6 max-w-md space-y-2 text-sm font-light text-gray-500 leading-relaxed">
+                <h2 className="text-xs tracking-[0.15em] uppercase text-gray-400">
+                  Shipping
+                </h2>
+                <p>
+                  Shipping is included to the US and Canada. Each painting is
+                  carefully packed and ships within 5 business days with tracking.
+                </p>
+              </div>
+            )}
           </div>
         </div>
       </motion.div>
