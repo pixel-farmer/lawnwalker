@@ -152,7 +152,7 @@ export const products = [
     medium: 'Oil on Wood with 1-1/2 inch cradle',
     size: '6x6 inches',
     year: '2026',
-    description: '',
+    description: 'Unframed, ready to hang.',
     images: ['/textures/Lotus-Eater.jpg'],
     thumbnail: '/textures/Lotus-Eater.jpg',
     status: 'available',

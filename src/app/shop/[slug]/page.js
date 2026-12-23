@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${product.title} | Lawn Walker`,
-    description: product.description || `${product.title} — ${product.medium}`,
+    description: [`${product.title} — ${product.medium}.`, product.description].filter(Boolean).join(' '),
   }
 }
 
