@@ -195,6 +195,24 @@ export const products = [
     featured: false,
     stripePriceId: null,
   },
+  {
+    id: 11,
+    slug: 'knowing-cat',
+    productType: PRODUCT_TYPE.ORIGINAL,
+    title: 'Knowing Cat',
+    price: 9500,
+    medium: 'Acrylic on Matte Board',
+    size: '5x7 inches',
+    framed: 'No',
+    year: '2026',
+    description: '',
+    images: ['/textures/KnowingCat.jpg'],
+    thumbnail: '/textures/KnowingCat.jpg',
+    status: 'available',
+    quantity: 1,
+    featured: false,
+    stripePriceId: null,
+  },
   /*
    * Future print example (uncomment when ready):
    *
