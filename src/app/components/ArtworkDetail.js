@@ -46,7 +46,7 @@ export default function ArtworkDetail({ product }) {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
           <div className="space-y-4">
             <div
-              className={`relative w-full overflow-hidden rounded-lg bg-gray-50 ${
+              className={`relative w-full ${
                 available ? '' : 'opacity-90'
               }`}
             >
@@ -55,7 +55,7 @@ export default function ArtworkDetail({ product }) {
                   src={activeImage}
                   alt={product.title}
                   fill
-                  className={`object-cover ${available ? '' : 'opacity-60 grayscale-[15%]'}`}
+                  className={`object-contain object-top ${available ? '' : 'opacity-60 grayscale-[15%]'}`}
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
@@ -127,7 +127,10 @@ export default function ArtworkDetail({ product }) {
                 {product.price != null && (
                   <div className="flex gap-3">
                     <dt className="text-gray-400 w-24 shrink-0">Price</dt>
-                    <dd className="text-gray-600">{formatPrice(product.price)}</dd>
+                    <dd className="text-gray-600">
+                      {formatPrice(product.price)}
+                      {available && ' · Free shipping'}
+                    </dd>
                   </div>
                 )}
                 <div className="flex gap-3">
@@ -171,7 +174,7 @@ export default function ArtworkDetail({ product }) {
                   Shipping
                 </h2>
                 <p>
-                  Shipping is included to the US and Canada. Each painting is
+                  Free shipping to the US and Canada. Each painting is
                   carefully packed and ships within 5 business days with tracking.
                 </p>
               </div>

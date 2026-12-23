@@ -196,7 +196,7 @@ export default function CartPage() {
               )}
 
               <p className="text-sm text-gray-500 font-light">
-                Secure checkout powered by Stripe.
+                Free shipping to the US and Canada. Secure checkout powered by Stripe.
               </p>
             </div>
           </div>

@@ -16,7 +16,7 @@ export default function ShopCatalog({ products }) {
           Shop
         </h1>
         <p className="max-w-2xl text-gray-500 text-lg font-thin leading-relaxed">
-          Welcome to the shop. More products coming soon.
+          Welcome to the shop. Free shipping to the US and Canada. More products coming soon.
         </p>
       </motion.div>
 
