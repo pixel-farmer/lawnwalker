@@ -308,6 +308,21 @@ export function getShopCatalogProducts() {
   return products.filter(isShopCatalogProduct)
 }
 
+/** Shop sections in display order, grouped by medium. Empty sections are left out. */
+export function groupByMedium(items) {
+  const oils = items.filter((item) => /^oil/i.test(item.medium))
+  const acrylics = items.filter((item) => /^acrylic/i.test(item.medium))
+  const other = items.filter(
+    (item) => !oils.includes(item) && !acrylics.includes(item)
+  )
+
+  return [
+    { title: 'Oils', items: oils },
+    { title: 'Acrylics', items: acrylics },
+    { title: 'Other', items: other },
+  ].filter((section) => section.items.length > 0)
+}
+
 export function getShopOriginals() {
   return getShopCatalogProducts().filter(isOriginal)
 }
