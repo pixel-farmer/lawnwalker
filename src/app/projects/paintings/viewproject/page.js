@@ -41,7 +41,7 @@ export default function ViewProject() {
         transition={{ duration: 0.9, ease: 'easeOut', delay: 0.2 }}
         className="w-full"
       >
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-8 md:gap-8">
           {galleryProducts.map((piece) => (
             <div 
               key={piece.id} 
@@ -53,14 +53,15 @@ export default function ViewProject() {
                   src={getPrimaryImage(piece)}
                   alt={piece.title}
                   width={400}
-                  height={500}
-                  className="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105"
+                  height={533}
+                  sizes="(max-width: 767px) 50vw, (max-width: 1023px) 33vw, 25vw"
+                  className="w-full aspect-[3/4] object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300" />
               </div>
               
               <div className="space-y-2">
-                <h3 className="text-xl font-medium text-gray-600 font-headline">{piece.title}</h3>
+                <h3 className="text-lg md:text-xl font-medium text-gray-600 font-headline">{piece.title}</h3>
                 <p className="text-sm text-gray-500">{piece.year}</p>
                 <p className="text-sm text-gray-500">{piece.medium}</p>
                 <p className="text-sm text-gray-500">{getProductSize(piece)}</p>
