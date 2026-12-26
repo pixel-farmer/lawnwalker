@@ -3,6 +3,9 @@ const SUBSTACK_URL = 'https://lawnwalker.substack.com'
 /** Add new accounts here and they appear in the footer on every page. */
 const socialLinks = [
   { label: 'Instagram', href: 'https://www.instagram.com/lawnwalker/' },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@lawnwalkerart' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@lawnwalker' },
+  { label: 'X', href: 'https://x.com/lawn_walker' },
   { label: 'Substack', href: SUBSTACK_URL },
 ]
 
