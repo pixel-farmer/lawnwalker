@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 import ArtworkDetail from '@/app/components/ArtworkDetail'
 import {
+  getPrimaryImage,
   getProductBySlug,
   getShopCatalogProducts,
   isShopCatalogProduct,
@@ -24,6 +25,17 @@ export async function generateMetadata({ params }) {
   return {
     title: `${product.title} | Lawn Walker`,
     description: [`${product.title} — ${product.medium}.`, product.description].filter(Boolean).join(' '),
+    openGraph: {
+      type: 'website',
+      siteName: 'Lawn Walker',
+      images: [
+        {
+          // Resized copy: many sites skip preview images that are too large.
+          url: `/_next/image?url=${encodeURIComponent(getPrimaryImage(product))}&w=1200&q=75`,
+          alt: product.title,
+        },
+      ],
+    },
   }
 }
 
