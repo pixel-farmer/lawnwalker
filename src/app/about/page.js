@@ -22,10 +22,26 @@ export default function AboutPage() {
             </h1>
             <div className="space-y-4 text-gray-500 font-light leading-relaxed text-base md:text-lg">
               <p>
-              Lawn Walker creates paintings that inhabit the delicate space between innocence and unease. Her figures—often children paired with symbolic animals—stand with a calm, almost solemn presence, as if caught in the middle of a story the viewer has just stepped into. Through muted palettes, subtle textures, and an economy of gesture, Walker draws out the quiet emotional undercurrents that linger beneath memory, identity, and the inner life.</p>
+                I learned early to keep a still face. The people I paint know how to do that too.
+              </p>
               <p>
-              Influenced by folk imagery, early portraiture, and psychological narrative, her work blends the familiar with the uncanny. Each character appears both vulnerable and self-possessed, inviting the viewer into a world where tenderness and mystery coexist. The animals they hold—rabbits, crows, and other companions—act as emotional echoes or symbolic guides, deepening the painting’s sense of story and atmosphere.</p>
-              <p>Walker’s process is grounded in layered surfaces and a restrained, intentional mark-making that gives each piece a worn, timeless quality. Rather than relying on spectacle, she builds resonance through subtlety: the tilt of a head, the stillness of a gaze, the quiet tension between subject and setting.</p>
+                They look calm. They aren&rsquo;t. What they feel comes out in other ways: in what they hold, in messages scratched into the paint, in things painted out or reworked.
+              </p>
+              <p>
+                I&rsquo;m drawn to what people survive and what they turn it into. My figures aren&rsquo;t asking for rescue. They&rsquo;ve been through the fire, and they&rsquo;re looking right at you.
+              </p>
+              <p className="pt-2 text-sm md:text-base">
+                Lawn Walker received an Emerging Artist Fellowship from the{' '}
+                <a
+                  href="https://arts.delaware.gov/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-gray-900 transition-colors"
+                >
+                  Delaware Division of the Arts
+                </a>{' '}
+                in 2006 and an Honorable Mention in 2011.
+              </p>
             </div>
           </div>
 
