@@ -15,7 +15,7 @@ export default function SiteFooter() {
       <div className="max-w-7xl mx-auto px-8 md:px-12 py-12 flex flex-col md:flex-row md:items-center md:justify-between gap-10">
         <div className="space-y-4">
           <h2 className="text-lg font-medium text-gray-600 font-headline">
-            Stories behind the paintings, and what gets painted out.
+            Stories about the paintings and the messy human things behind them.
           </h2>
           <a
             href={`${SUBSTACK_URL}/subscribe`}
