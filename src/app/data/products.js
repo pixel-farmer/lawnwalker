@@ -213,6 +213,23 @@ export const products = [
     featured: false,
     stripePriceId: null,
   },
+  {
+    id: 12,
+    slug: 'eve',
+    productType: PRODUCT_TYPE.ORIGINAL,
+    title: 'Eve',
+    price: null,
+    medium: '',
+    size: '',
+    year: '2026',
+    description: '',
+    images: ['/textures/eve.JPG'],
+    thumbnail: '/textures/eve.JPG',
+    status: 'not_for_sale',
+    quantity: 1,
+    featured: false,
+    stripePriceId: null,
+  },
   /*
    * Future print example (uncomment when ready):
    *
