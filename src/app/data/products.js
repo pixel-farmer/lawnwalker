@@ -32,7 +32,7 @@ export const products = [
     thumbnail: '/textures/eve.JPG',
     status: 'not_for_sale',
     quantity: 1,
-    featured: false,
+    featured: true,
     stripePriceId: null,
   },
   {
@@ -49,7 +49,7 @@ export const products = [
     thumbnail: '/textures/holding-the-white-cat.JPG',
     status: 'not_for_sale',
     quantity: 1,
-    featured: false,
+    featured: true,
     stripePriceId: null,
   },
   {
@@ -67,7 +67,7 @@ export const products = [
     thumbnail: '/textures/art-girl-bunny01-th.jpg',
     status: 'not_for_sale',
     quantity: 1,
-    featured: true,
+    featured: false,
     stripePriceId: null,
   },
   {
@@ -103,7 +103,7 @@ export const products = [
     thumbnail: '/textures/standing-wheat-th.JPG',
     status: 'not_for_sale',
     quantity: 1,
-    featured: true,
+    featured: false,
     stripePriceId: null,
   },
   {
@@ -121,7 +121,7 @@ export const products = [
     thumbnail: '/textures/cornfield-th.jpg',
     status: 'not_for_sale',
     quantity: 1,
-    featured: true,
+    featured: false,
     stripePriceId: null,
   },
   {
@@ -139,7 +139,7 @@ export const products = [
     thumbnail: '/textures/StandingBoyBunny1024.jpg',
     status: 'not_for_sale',
     quantity: 1,
-    featured: true,
+    featured: false,
     stripePriceId: null,
   },
   {
@@ -157,7 +157,7 @@ export const products = [
     thumbnail: '/textures/crow.jpg',
     status: 'not_for_sale',
     quantity: 1,
-    featured: true,
+    featured: false,
     stripePriceId: null,
   },
   {
@@ -208,7 +208,7 @@ export const products = [
     thumbnail: '/textures/BlueRibbons.jpg',
     status: 'not_for_sale',
     quantity: 1,
-    featured: false,
+    featured: true,
     stripePriceId: null,
   },
   {
