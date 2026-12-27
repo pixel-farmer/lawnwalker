@@ -30,6 +30,9 @@ export default function AboutPage() {
               <p>
                 I&rsquo;m drawn to what people survive and what they turn it into. My figures aren&rsquo;t asking for rescue. They&rsquo;ve been through the fire, and they&rsquo;re looking right at you.
               </p>
+              <p>
+                I call my work Folk Expressionism: still, watchful figures with a great deal going on beneath the surface.
+              </p>
               <p className="pt-2 text-sm md:text-base">
                 Lawn Walker received an Emerging Artist Fellowship from the{' '}
                 <a
