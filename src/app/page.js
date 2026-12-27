@@ -13,7 +13,6 @@ const featuredProducts = getFeaturedProducts()
 
 export default function HomePage() {
   const [currentIndex, setCurrentIndex] = useState(0)
-  const [isHovered, setIsHovered] = useState(false)
   const [isMounted, setIsMounted] = useState(false)
 
   useEffect(() => {
@@ -21,7 +20,7 @@ export default function HomePage() {
   }, [])
 
   useEffect(() => {
-    if (!isMounted || isHovered) return
+    if (!isMounted) return
 
     const interval = setInterval(() => {
       setCurrentIndex(
@@ -30,54 +29,48 @@ export default function HomePage() {
     }, 4000)
 
     return () => clearInterval(interval)
-  }, [isMounted, isHovered])
+  }, [isMounted])
 
   const currentPiece = featuredProducts[currentIndex]
 
   return (
     <main className="min-h-screen bg-white flex flex-col items-center justify-center" style={{ backgroundColor: '#ffffff' }}>
-      <div 
-        className="flex flex-col items-center justify-center flex-1 w-full px-4 py-20"
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-      >
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.div
-            key={currentPiece.id}
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.95 }}
-            transition={{ duration: 0.5, ease: 'easeInOut' }}
-            className="max-w-2xl w-full"
-          >
-            <div className="relative aspect-[3/4] w-full">
+      <div className="flex flex-col items-center justify-start flex-1 w-full px-4 py-20">
+        <div className="grid max-w-2xl w-full">
+          {/* Reserves room for the tallest painting so the footer doesn't move between slides */}
+          <div aria-hidden="true" className="[grid-area:1/1] invisible">
+            <div className="aspect-[3/4] w-full" />
+            <div className="h-28" />
+          </div>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.div
+              key={currentPiece.id}
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.95 }}
+              transition={{ duration: 0.5, ease: 'easeInOut' }}
+              className="[grid-area:1/1] w-full"
+            >
               <Image
                 src={getCarouselImage(currentPiece)}
                 alt={currentPiece.title}
-                fill
-                className="object-contain"
+                width={currentPiece.thumbnailSize?.width ?? 900}
+                height={currentPiece.thumbnailSize?.height ?? 1200}
+                className="w-full h-auto"
                 priority={currentIndex === 0}
                 sizes="(max-width: 768px) 100vw, 800px"
               />
-            </div>
-          </motion.div>
-        </AnimatePresence>
-
-        <motion.div
-          key={`info-${currentPiece.id}`}
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -10 }}
-          transition={{ duration: 0.4, delay: 0.2 }}
-          className="mt-8 text-center space-y-2"
-        >
-          <h2 className="text-xl md:text-2xl font-light text-gray-900 tracking-wide font-headline">
-            {currentPiece.title}
-          </h2>
-          <p className="text-sm md:text-base text-gray-600 font-light">
-            {currentPiece.year} • {currentPiece.medium} • {getProductSize(currentPiece)}
-          </p>
-        </motion.div>
+              <div className="mt-8 text-center space-y-2">
+                <h2 className="text-xl md:text-2xl font-light text-gray-900 tracking-wide font-headline">
+                  {currentPiece.title}
+                </h2>
+                <p className="text-sm md:text-base text-gray-600 font-light">
+                  {currentPiece.year} • {currentPiece.medium} • {getProductSize(currentPiece)}
+                </p>
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </div>
     </main>
   )
