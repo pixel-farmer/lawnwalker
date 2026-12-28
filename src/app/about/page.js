@@ -25,7 +25,7 @@ export default function AboutPage() {
                 I learned early to keep a still face. The people I paint know how to do that too.
               </p>
               <p>
-                They look calm. They aren&rsquo;t. What they feel comes out in other ways: in what they hold, in messages scratched into the paint, in things painted out or reworked.
+                They look calm. They aren&rsquo;t. What they feel comes out in other ways: in what they hold, the settings where they exist, in things painted out or reworked.
               </p>
               <p>
                 I&rsquo;m drawn to what people survive and what they turn it into. My figures aren&rsquo;t asking for rescue. They&rsquo;ve been through the fire, and they&rsquo;re looking right at you.
