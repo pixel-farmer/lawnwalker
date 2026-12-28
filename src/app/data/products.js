@@ -45,7 +45,7 @@ export const products = [
     medium: 'Acrylic on Canvas',
     size: '11x14 inches',
     year: '2026',
-    description: 'Unframed, ready to hang.',
+    description: '',
     images: ['/textures/holding-the-white-cat.JPG'],
     thumbnail: '/textures/holding-the-white-cat.JPG',
     thumbnailSize: { width: 1250, height: 1600 },
